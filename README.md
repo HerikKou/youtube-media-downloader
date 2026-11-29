@@ -67,7 +67,6 @@ Download concluído com sucesso!
 | Problema | Solução |
 |---|---|
 | `yt-dlp` não encontrado | Execute `python -m pip install yt-dlp` |
-| Erro ao juntar ou converter | Instale o FFmpeg e confirme que está no `PATH` |
 | Download parou de funcionar | Atualize o yt-dlp: `python -m pip install -U yt-dlp` |
 | Diretório inválido | Verifique se o caminho existe e se você tem permissão de escrita |
 
