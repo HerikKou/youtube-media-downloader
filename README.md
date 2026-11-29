@@ -57,7 +57,7 @@ A aplicação solicitará:
 
 ```text
 Digite a URL do vídeo do YouTube: https://www.youtube.com/watch?v=XXXXXXXXXXX
-Digite o diretório de destino: C:\Users\voce\Downloads
+Digite o diretório de destino: C:\Users\user\Downloads
 Baixando...
 Download concluído com sucesso!
 ```
